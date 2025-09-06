@@ -1,0 +1,34 @@
+# Thư mục build
+bin/
+obj/
+out/
+build/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# File tạm thời và log
+*.log
+*.tmp
+
+# File thực thi
+*.exe
+*.dll
+*.lib
+*.pdb
+
+# File cấu hình cục bộ
+*.vcxproj.user
+*.csproj.user
+
+# Tệp ẩn của hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Thư mục chứa packages 
+/packages/
+/packages/
